@@ -2,6 +2,10 @@ CS 2261 Final Project
 
 This was a project I made for my Media Device Architecture class.  It is written in C for a Game Boy Advance emulator.
 
+Below are some screen shots of the project:
+![](wiki pictures/death.png)
+
+
 To run the project, you must first download either the Boycott Advance (MAC) or Visual Boy Advance (Windows) emulator.
 
 Boycott Advance:  http://www.bannister.org/software/ba.htm
