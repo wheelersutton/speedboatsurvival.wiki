@@ -16,6 +16,7 @@ Players move the boat using the directional pad buttons (up, down, left, and rig
 
 Upon losing the game, players can enter their initials and see how the match up on the high scores page.
 ![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/death.png)
+
 ![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/scores.png)
 
 To run the project, you must first download either the Boycott Advance (MAC) or Visual Boy Advance (Windows) emulator.
