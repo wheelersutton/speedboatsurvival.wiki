@@ -5,8 +5,11 @@
 This was a project I made for my Media Device Architecture class.  It is written in C for a Game Boy Advance emulator.
 
 Below are some screen shots of the project:
+![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/intro.png)
+![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/instructions.png)
+![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/game.png)
 ![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/death.png)
-
+![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/scores.png)
 
 To run the project, you must first download either the Boycott Advance (MAC) or Visual Boy Advance (Windows) emulator.
 
