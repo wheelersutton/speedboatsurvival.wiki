@@ -1,4 +1,6 @@
-CS 2261 Final Project
+### CS 2261 Final Project: Speed Boat Survival
+
+![](https://github.com/wheelersutton/speedboatsurvival/blob/master/wiki%20pictures/start.png)
 
 This was a project I made for my Media Device Architecture class.  It is written in C for a Game Boy Advance emulator.
 
